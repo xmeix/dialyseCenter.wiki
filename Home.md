@@ -1,7 +1,1 @@
-![screencapture-localhost-php-projects-dialyseCenter-PagePatient-src-PagePatient-php-2023-09-24-12_56_22](https://github.com/xmeix/dialyseCenter/assets/88194361/4b612a04-2e5b-4c2f-91b1-023faa4ff7e6)
-![screencapture-localhost-php-projects-dialyseCenter-PageAdmin-src-SeancesEdt-php-2023-09-24-12_51_20](https://github.com/xmeix/dialyseCenter/assets/88194361/d942ac13-f70c-4705-a51b-0394cb89a4a7)
-![screencapture-localhost-php-projects-dialyseCenter-PageAdmin-src-SeancesEdt-php-2023-09-24-12_49_53 (1)](https://github.com/xmeix/dialyseCenter/assets/88194361/e9b1cab7-6dce-45c5-a927-5f541e79ca99)
-![screencapture-localhost-php-projects-dialyseCenter-PageAdmin-src-ListePatients-php-2023-09-24-12_48_19](https://github.com/xmeix/dialyseCenter/assets/88194361/c941403e-4bc4-4c89-acc6-a7a6ee4bce3a)
-![screencapture-localhost-php-projects-dialyseCenter-HomePage-src-HomePage-php-2023-09-24-12_39_08](https://github.com/xmeix/dialyseCenter/assets/88194361/54aa9636-7791-49b4-8f77-ee8168f734db)
-![imakjhge](https://github.com/xmeix/dialyseCenter/assets/88194361/7f082559-5ad2-4b9c-bc2b-d12e1c1e8efe)
-![imalkjkhge](https://github.com/xmeix/dialyseCenter/assets/88194361/07f5b0df-e027-49b4-be22-3db5a8a385bf)
+1
